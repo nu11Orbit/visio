@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://smrk-s-workspace-mucmpv.eu-central-1.xata.sh/db/orbit_visio",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
